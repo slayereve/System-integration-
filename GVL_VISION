@@ -1,0 +1,4 @@
+miAdsSendStrobe    : BOOL := FALSE;
+miAdsReceiveStrobe : BOOL := FALSE;
+mxWriteArray       : BOOL := FALSE;
+miAdsSendValueArray : ARRAY[0..9] OF INT;
