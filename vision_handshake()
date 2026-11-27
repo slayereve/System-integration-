@@ -1,4 +1,4 @@
-PROGRAM Vision
+PROGRAM Vision_handshake
 VAR
     miPhase   : INT := 0;
     mxSuccess : BOOL := FALSE;
